@@ -1,0 +1,632 @@
+{
+  "meta": {
+    "source": "Figma 'Frontend Test Figma (Copy)' file key iG2Fx98yaDIUMJDVGTyd0w, frame 'Frame 1736' (node 70-14135), 1440x1606",
+    "extracted": "2026-12-09",
+    "method": "view-only link share; specs measured from the rendered canvas at 100% zoom; product images are the file's original image fills (not canvas crops)",
+    "currency": "USD",
+    "notes": [
+      "Card prices and review-panel prices disagree for Wyze Cam Pan v3. price/compareAtPrice below are the values that reproduce the design's seed totals; cardPrice/cardCompareAtPrice are what the product card shows.",
+      "Two values are rendered without a decimal point in the file ($8998, $2992). They are stored corrected, with a note on each product.",
+      "'Learn More' links in the design are unstyled default-blue links with no destination defined, so learnMoreUrl is null.",
+      "Product images downloaded from wyze.com's Shopify CDN on 2026-12-09 at native resolution; each file keeps the source transparency. sense-hub.png and badge-100-percent-guarantee.png come from the Figma file itself."
+    ],
+    "imageSources": {
+      "badge-100-percent-guarantee.png": {
+        "size": [
+          261,
+          261
+        ],
+        "alpha": [
+          0,
+          255
+        ],
+        "bytes": 34415,
+        "source": "(from the Figma file image fill)"
+      },
+      "cam-battery-pro.png": {
+        "size": [
+          2000,
+          2000
+        ],
+        "alpha": [
+          0,
+          255
+        ],
+        "bytes": 939891,
+        "source": "https://cdn.shopify.com/s/files/1/0580/0450/4738/files/wyze-battery-cam-pro-wyze-labs-inc-1939761.png"
+      },
+      "cam-duo-doorbell-black.png": {
+        "size": [
+          1000,
+          1000
+        ],
+        "alpha": [
+          0,
+          255
+        ],
+        "bytes": 304974,
+        "source": "https://cdn.shopify.com/s/files/1/0580/0450/4738/files/wyze-duo-cam-battery-doorbell-wyze-labs-inc-148701.png"
+      },
+      "cam-duo-doorbell.png": {
+        "size": [
+          1000,
+          1000
+        ],
+        "alpha": [
+          0,
+          255
+        ],
+        "bytes": 456076,
+        "source": "https://cdn.shopify.com/s/files/1/0580/0450/4738/files/wyze-duo-cam-battery-doorbell-wyze-labs-inc-250890.png"
+      },
+      "cam-floodlight-v2-black.png": {
+        "size": [
+          1000,
+          1000
+        ],
+        "alpha": [
+          0,
+          255
+        ],
+        "bytes": 202928,
+        "source": "https://cdn.shopify.com/s/files/1/0580/0450/4738/files/wyze-cam-floodlight-v2-wyze-labs-inc-863303.png"
+      },
+      "cam-floodlight-v2.png": {
+        "size": [
+          1000,
+          1000
+        ],
+        "alpha": [
+          0,
+          255
+        ],
+        "bytes": 260438,
+        "source": "https://cdn.shopify.com/s/files/1/0580/0450/4738/files/wyze-cam-floodlight-v2-wyze-labs-inc-339891.png"
+      },
+      "cam-pan-v3.png": {
+        "size": [
+          1868,
+          1868
+        ],
+        "alpha": [
+          0,
+          255
+        ],
+        "bytes": 453103,
+        "source": "https://cdn.shopify.com/s/files/1/0580/0450/4738/files/wyze-cam-pan-v3-wyze-labs-inc-4415418.webp"
+      },
+      "cam-unlimited.png": {
+        "size": [
+          1557,
+          1501
+        ],
+        "alpha": [
+          255,
+          255
+        ],
+        "bytes": 836235,
+        "source": "https://cdn.shopify.com/s/files/1/0580/0450/4738/files/wyze-cam-unlimited-wyze-labs-inc-3683206.png"
+      },
+      "cam-v4-grey.png": {
+        "size": [
+          2000,
+          2000
+        ],
+        "alpha": [
+          0,
+          255
+        ],
+        "bytes": 1049240,
+        "source": "https://cdn.shopify.com/s/files/1/0580/0450/4738/files/wyze-cam-v4-wyze-labs-inc-7932440.png"
+      },
+      "cam-v4.png": {
+        "size": [
+          2000,
+          2000
+        ],
+        "alpha": [
+          0,
+          255
+        ],
+        "bytes": 1046894,
+        "source": "https://cdn.shopify.com/s/files/1/0580/0450/4738/files/wyze-cam-v4-wyze-labs-inc-5186547.png"
+      },
+      "microsd-256gb.png": {
+        "size": [
+          650,
+          651
+        ],
+        "alpha": [
+          0,
+          255
+        ],
+        "bytes": 55546,
+        "source": "https://cdn.shopify.com/s/files/1/0580/0450/4738/products/wyze-microsd-card-wyze-labs-inc-814588.png"
+      },
+      "sense-hub.png": {
+        "size": [
+          275,
+          275
+        ],
+        "alpha": [
+          0,
+          255
+        ],
+        "bytes": 52116,
+        "source": "(from the Figma file image fill)"
+      },
+      "sense-motion-sensor.png": {
+        "size": [
+          2048,
+          2048
+        ],
+        "alpha": [
+          0,
+          255
+        ],
+        "bytes": 2476977,
+        "source": "https://cdn.shopify.com/s/files/1/0580/0450/4738/products/wyze-sense-motion-sensor-wyze-labs-inc-814192.png"
+      }
+    }
+  },
+  "steps": [
+    {
+      "id": "cameras",
+      "number": 1,
+      "label": "STEP 1 OF 4",
+      "title": "Choose your cameras",
+      "icon": "camera",
+      "expandedByDefault": true
+    },
+    {
+      "id": "plan",
+      "number": 2,
+      "label": "STEP 2 OF 4",
+      "title": "Choose your plan",
+      "icon": "shield"
+    },
+    {
+      "id": "sensors",
+      "number": 3,
+      "label": "STEP 3 OF 4",
+      "title": "Choose your sensors",
+      "icon": "sensor"
+    },
+    {
+      "id": "protection",
+      "number": 4,
+      "label": "STEP 4 OF 4",
+      "title": "Add extra protection",
+      "icon": "grid"
+    }
+  ],
+  "products": [
+    {
+      "id": "cam-v4",
+      "name": "Wyze Cam v4",
+      "description": "The clearest Wyze Cam ever made.",
+      "learnMoreUrl": null,
+      "price": 27.98,
+      "compareAtPrice": 35.98,
+      "discountLabel": "Save 22%",
+      "currency": "USD",
+      "minQty": 0,
+      "maxQty": null,
+      "defaultQty": 1,
+      "category": "cameras",
+      "required": false,
+      "image": "cam-v4.png",
+      "variants": [
+        {
+          "id": "cam-v4-white",
+          "label": "White",
+          "swatch": "#FFFFFF",
+          "image": "cam-v4.png"
+        },
+        {
+          "id": "cam-v4-grey",
+          "label": "Grey",
+          "swatch": "#9E9E9E",
+          "image": "cam-v4-grey.png"
+        },
+        {
+          "id": "cam-v4-black",
+          "label": "Black",
+          "swatch": "#1C1C1C",
+          "image": "cam-v4-black.png"
+        }
+      ],
+      "imageSize": [
+        2000,
+        2000
+      ]
+    },
+    {
+      "id": "cam-pan-v3",
+      "name": "Wyze Cam Pan v3",
+      "description": "360° pan and 180° tilt security camera.",
+      "learnMoreUrl": null,
+      "price": 23.99,
+      "compareAtPrice": 28.99,
+      "cardPrice": 34.98,
+      "cardCompareAtPrice": 39.98,
+      "discountLabel": "Save 12%",
+      "currency": "USD",
+      "minQty": 0,
+      "maxQty": null,
+      "defaultQty": 2,
+      "category": "cameras",
+      "required": false,
+      "image": "cam-pan-v3.png",
+      "note": "Review panel shows qty 2 as $57.98 struck / $47.98, i.e. 28.99 / 23.99 per unit. The card shows 39.98 / 34.98. Using the card prices the seed total becomes 209.87, not 187.89.",
+      "variants": [
+        {
+          "id": "cam-pan-v3-white",
+          "label": "White",
+          "swatch": "#FFFFFF",
+          "image": "cam-pan-v3.png"
+        },
+        {
+          "id": "cam-pan-v3-black",
+          "label": "Black",
+          "swatch": "#1C1C1C",
+          "image": "cam-pan-v3-black.png"
+        }
+      ],
+      "imageSize": [
+        1868,
+        1868
+      ]
+    },
+    {
+      "id": "cam-floodlight-v2",
+      "name": "Wyze Cam Floodlight v2",
+      "description": "2K floodlight camera with a 160° wide-angle view for your garage.",
+      "learnMoreUrl": null,
+      "price": 69.98,
+      "compareAtPrice": 89.98,
+      "discountLabel": "Save 22%",
+      "currency": "USD",
+      "minQty": 0,
+      "maxQty": null,
+      "defaultQty": 0,
+      "category": "cameras",
+      "required": false,
+      "image": "cam-floodlight-v2.png",
+      "imageSize": [
+        1000,
+        1000
+      ],
+      "variants": [
+        {
+          "id": "cam-floodlight-v2-white",
+          "label": "White",
+          "swatch": "#FFFFFF",
+          "image": "cam-floodlight-v2.png"
+        },
+        {
+          "id": "cam-floodlight-v2-black",
+          "label": "Black",
+          "swatch": "#1C1C1C",
+          "image": "cam-floodlight-v2-black.png"
+        }
+      ]
+    },
+    {
+      "id": "cam-duo-doorbell",
+      "name": "Wyze Duo Cam Doorbell",
+      "description": "Two cameras. Two views. Double the porch protection.",
+      "learnMoreUrl": null,
+      "price": 69.98,
+      "compareAtPrice": null,
+      "discountLabel": null,
+      "currency": "USD",
+      "minQty": 0,
+      "maxQty": null,
+      "defaultQty": 0,
+      "category": "cameras",
+      "required": false,
+      "image": "cam-duo-doorbell.png",
+      "imageSize": [
+        1000,
+        1000
+      ],
+      "variants": [
+        {
+          "id": "cam-duo-doorbell-white",
+          "label": "White",
+          "swatch": "#FFFFFF",
+          "image": "cam-duo-doorbell-silver.png"
+        },
+        {
+          "id": "cam-duo-doorbell-black",
+          "label": "Black",
+          "swatch": "#1C1C1C",
+          "image": "cam-duo-doorbell.png"
+        }
+      ],
+      "note": "Wyze sells this doorbell in Silver and Black; the design shows a black unit with a \"White\" chip, so the White variant points at the silver render."
+    },
+    {
+      "id": "cam-battery-pro",
+      "name": "Wyze Battery Cam Pro",
+      "description": "Protect anywhere. See everything in 2.5K HDR. No power outlet or electrician needed.",
+      "learnMoreUrl": null,
+      "price": 89.98,
+      "compareAtPrice": null,
+      "discountLabel": null,
+      "currency": "USD",
+      "minQty": 0,
+      "maxQty": null,
+      "defaultQty": 0,
+      "category": "cameras",
+      "required": false,
+      "image": "cam-battery-pro.png",
+      "note": "The file renders this price as \"$8998\" with no decimal point. Stored as 89.98.",
+      "variants": [
+        {
+          "id": "cam-battery-pro-white",
+          "label": "White",
+          "swatch": "#FFFFFF",
+          "image": "cam-battery-pro.png"
+        },
+        {
+          "id": "cam-battery-pro-black",
+          "label": "Black",
+          "swatch": "#1C1C1C",
+          "image": "cam-battery-pro-black.png"
+        }
+      ],
+      "imageSize": [
+        2000,
+        2000
+      ]
+    },
+    {
+      "id": "sense-motion-sensor",
+      "name": "Wyze Sense Motion Sensor",
+      "description": null,
+      "learnMoreUrl": null,
+      "price": 29.99,
+      "compareAtPrice": null,
+      "discountLabel": null,
+      "currency": "USD",
+      "minQty": 0,
+      "maxQty": null,
+      "defaultQty": 2,
+      "category": "sensors",
+      "required": false,
+      "image": "sense-motion-sensor.png",
+      "imageSize": [
+        2048,
+        2048
+      ],
+      "note": "Only appears in the review panel, as qty 2 for $59.98 (29.99 per unit). Identify the image before shipping: the fill is a plain white box and I could not confirm it is the motion sensor.",
+      "variants": []
+    },
+    {
+      "id": "sense-hub",
+      "name": "Wyze Sense Hub (Required)",
+      "description": null,
+      "learnMoreUrl": null,
+      "price": 0,
+      "compareAtPrice": 29.92,
+      "discountLabel": "FREE",
+      "currency": "USD",
+      "minQty": 1,
+      "maxQty": null,
+      "defaultQty": 1,
+      "category": "sensors",
+      "required": true,
+      "image": "sense-hub.png",
+      "imageSize": [
+        275,
+        275
+      ],
+      "note": "Wyze no longer lists the Sense Hub on wyze.com, so this is the file's own image fill (275x275). Ask the user for a bigger one if it matters.",
+      "variants": []
+    },
+    {
+      "id": "microsd-256gb",
+      "name": "Wyze MicroSD Card (256GB)",
+      "description": null,
+      "learnMoreUrl": null,
+      "price": 20.98,
+      "compareAtPrice": null,
+      "discountLabel": null,
+      "currency": "USD",
+      "minQty": 0,
+      "maxQty": null,
+      "defaultQty": 2,
+      "category": "accessories",
+      "required": false,
+      "image": "microsd-256gb.png",
+      "imageSize": [
+        650,
+        651
+      ],
+      "note": "Review panel shows qty 2 for $41.96 (20.98 per unit).",
+      "variants": []
+    },
+    {
+      "id": "cam-unlimited",
+      "name": "Cam Unlimited",
+      "description": null,
+      "learnMoreUrl": null,
+      "price": 9.99,
+      "compareAtPrice": 12.99,
+      "priceUnit": "month",
+      "discountLabel": null,
+      "currency": "USD",
+      "minQty": 1,
+      "maxQty": 1,
+      "defaultQty": 1,
+      "category": "plan",
+      "required": false,
+      "image": "cam-unlimited.png",
+      "note": "Wyze publishes this as a marketing graphic (dark background, includes a phone mock-up), not a standalone logo mark. A cropped logo can be produced if needed.",
+      "variants": [],
+      "imageSize": [
+        1557,
+        1501
+      ]
+    },
+    {
+      "id": "fast-shipping",
+      "name": "Fast Shipping",
+      "description": null,
+      "learnMoreUrl": null,
+      "price": 0,
+      "compareAtPrice": 5.99,
+      "discountLabel": "FREE",
+      "currency": "USD",
+      "minQty": 1,
+      "maxQty": 1,
+      "defaultQty": 1,
+      "category": "shipping",
+      "required": false,
+      "image": null,
+      "variants": []
+    }
+  ],
+  "reviewDefaults": {
+    "groupOrder": [
+      "cameras",
+      "sensors",
+      "accessories",
+      "plan"
+    ],
+    "groupLabels": {
+      "cameras": "CAMERAS",
+      "sensors": "SENSORS",
+      "accessories": "ACCESSORIES",
+      "plan": "PLAN"
+    },
+    "heading": "Your security system",
+    "subheading": "Review your personalized protection system designed to keep what matters most safe.",
+    "returnsTitle": "30-day hassle-free returns",
+    "returnsBody": "If you're not totally in love with the product, we will refund you 100%.",
+    "monthlyPillTemplate": "as low as ${monthly}/mo",
+    "monthlyPillValue": 19.19,
+    "savingsTemplate": "Congrats! You're saving ${saved} on your security bundle!",
+    "checkoutLabel": "Checkout",
+    "saveLaterLabel": "Save my system for later",
+    "nextButtonTemplate": "Next: {nextStepTitle}",
+    "shipping": {
+      "productId": "fast-shipping",
+      "price": 0,
+      "compareAtPrice": 5.99
+    },
+    "plan": {
+      "productId": "cam-unlimited",
+      "price": 9.99,
+      "compareAtPrice": 12.99,
+      "unit": "month"
+    },
+    "badge": {
+      "label": "100% satisfaction guarantee",
+      "image": "badge-100-percent-guarantee.png",
+      "imageSize": [
+        261,
+        261
+      ]
+    }
+  },
+  "seedTotals": {
+    "compareAtTotal": 238.81,
+    "total": 187.89,
+    "saved": 50.92,
+    "breakdown": [
+      {
+        "id": "cam-v4",
+        "qty": 1,
+        "linePrice": 27.98,
+        "lineCompareAt": 35.98
+      },
+      {
+        "id": "cam-pan-v3",
+        "qty": 2,
+        "linePrice": 47.98,
+        "lineCompareAt": 57.98
+      },
+      {
+        "id": "sense-motion-sensor",
+        "qty": 2,
+        "linePrice": 59.98,
+        "lineCompareAt": 59.98
+      },
+      {
+        "id": "sense-hub",
+        "qty": 1,
+        "linePrice": 0,
+        "lineCompareAt": 29.92
+      },
+      {
+        "id": "microsd-256gb",
+        "qty": 2,
+        "linePrice": 41.96,
+        "lineCompareAt": 41.96
+      },
+      {
+        "id": "cam-unlimited",
+        "qty": 1,
+        "linePrice": 9.99,
+        "lineCompareAt": 12.99
+      },
+      {
+        "id": "fast-shipping",
+        "qty": 1,
+        "linePrice": 0,
+        "lineCompareAt": 5.99
+      }
+    ],
+    "check": "27.98 + 47.98 + 59.98 + 0 + 41.96 + 9.99 = 187.89; compare column = 238.81; 238.81 - 187.89 = 50.92. Shipping compare price (5.99) is shown struck but is not included in 238.81."
+  },
+  "designTokens": {
+    "colors": {
+      "brand": "#4E2FD2",
+      "panel": "#EDF4FF",
+      "selectedCardBorder": "#836DE0",
+      "rule": "#CED6DE",
+      "groupLabel": "#A8B2BD",
+      "heading": "#0B0D10",
+      "body": "#525457",
+      "struckPriceCard": "#D8392B",
+      "struckPricePanel": "#7F8892",
+      "green": "#0AA288",
+      "link": "#0000EE"
+    },
+    "type": {
+      "stepLabel": 12,
+      "stepTitle": 28,
+      "cardTitle": 18,
+      "cardBody": 14,
+      "button": 18,
+      "panelHeading": 28,
+      "panelBody": 16,
+      "rowName": 18,
+      "groupLabel": 11,
+      "totalLarge": 32,
+      "checkout": 16
+    },
+    "frame": {
+      "width": 1440,
+      "height": 1606,
+      "contentWidth": 1212
+    },
+    "cards": {
+      "count": 5,
+      "width": 225,
+      "gap": 14,
+      "height": 325
+    },
+    "reviewPanel": {
+      "width": 1212,
+      "height": 656,
+      "padding": 62,
+      "leftColumn": 549,
+      "gap": 54,
+      "rightColumn": 485
+    }
+  }
+}
