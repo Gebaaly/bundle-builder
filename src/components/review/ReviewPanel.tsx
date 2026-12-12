@@ -1,5 +1,6 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { useBundle } from '../../context/BundleContext'
+import { saveBundleState } from '../../hooks/useLocalStorage'
 import { calculateTotals, getReviewGroups } from '../../utils/calculations'
 import { formatPrice } from '../../utils/formatPrice'
 import { Button } from '../common/Button'
@@ -14,6 +15,19 @@ export interface ReviewPanelProps {
 export function ReviewPanel({ onSaveForLater }: ReviewPanelProps) {
   const { state, dispatch, data } = useBundle()
   const [isCheckoutOpen, setIsCheckoutOpen] = useState(false)
+  const [showSavedToast, setShowSavedToast] = useState(false)
+
+  useEffect(() => {
+    if (!showSavedToast) return
+    const timer = window.setTimeout(() => setShowSavedToast(false), 2500)
+    return () => window.clearTimeout(timer)
+  }, [showSavedToast])
+
+  function handleSaveForLater() {
+    saveBundleState(state)
+    setShowSavedToast(true)
+    onSaveForLater?.()
+  }
 
   const groups = getReviewGroups(state.quantities, data)
   const totals = calculateTotals(state.quantities, data)
@@ -104,8 +118,17 @@ export function ReviewPanel({ onSaveForLater }: ReviewPanelProps) {
             reviewDefaults={data.reviewDefaults}
             isCartEmpty={isCartEmpty}
             onCheckout={() => setIsCheckoutOpen(true)}
-            onSaveForLater={() => onSaveForLater?.()}
+            onSaveForLater={handleSaveForLater}
           />
+          {showSavedToast && (
+            <div
+              role="status"
+              aria-live="polite"
+              className="mt-2 rounded-[6px] bg-obsidian px-3 py-2 text-center text-[13px] font-medium text-white"
+            >
+              System saved
+            </div>
+          )}
         </div>
       </div>
 
