@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  /* Exact brand & neutral tokens */
+  --color-purple: #4E2FD2;
+  --color-obsidian: #0B0D10;
+  --color-gray-700: #525963;
+  --color-gray-600: #6F7882;
+  --color-gray-500: #A8B2BD;
+  --color-gray-400: #CED6DE;
+  --color-gray-300: #E6EBF0;
+  --color-gray-200: #F0F4F7;
+  --color-utility-gray-70: #575757;
+
+  /* Panel & semantic tokens (from Figma / spec) */
+  --color-panel: #EDF2FF;
+  --color-discount-red: #E5484D;
+  --color-savings-green: #00A67E;
+  --color-chip-active-border: #3CBFA0;
+  --color-chip-active-bg: #E9F8F3;
+  --color-link-blue: #1A1AE6;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    color: var(--color-obsidian);
+    background-color: #ffffff;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]) {
+    cursor: pointer;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
