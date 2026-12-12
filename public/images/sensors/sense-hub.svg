@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Wyze Sense Hub placeholder">
+  <rect x="30" y="30" width="140" height="140" rx="20" fill="#F0F4F7" stroke="#CED6DE" stroke-width="4" />
+  <rect x="46" y="46" width="108" height="108" rx="14" fill="#FFFFFF" stroke="#E6EBF0" stroke-width="2" />
+  <circle cx="100" cy="88" r="8" fill="#A8B2BD" />
+  <rect x="70" y="114" width="60" height="6" rx="3" fill="#CED6DE" />
+  <rect x="82" y="128" width="36" height="6" rx="3" fill="#E6EBF0" />
+</svg>

@@ -233,7 +233,7 @@
           "id": "cam-v4-black",
           "label": "Black",
           "swatch": "#1C1C1C",
-          "image": "cam-v4-black.png"
+          "image": "cam-v4-black.svg"
         }
       ],
       "imageSize": [
@@ -270,7 +270,7 @@
           "id": "cam-pan-v3-black",
           "label": "Black",
           "swatch": "#1C1C1C",
-          "image": "cam-pan-v3-black.png"
+          "image": "cam-pan-v3-black.svg"
         }
       ],
       "imageSize": [
@@ -336,7 +336,7 @@
           "id": "cam-duo-doorbell-white",
           "label": "White",
           "swatch": "#FFFFFF",
-          "image": "cam-duo-doorbell-silver.png"
+          "image": "cam-duo-doorbell-silver.svg"
         },
         {
           "id": "cam-duo-doorbell-black",
@@ -374,7 +374,7 @@
           "id": "cam-battery-pro-black",
           "label": "Black",
           "swatch": "#1C1C1C",
-          "image": "cam-battery-pro-black.png"
+          "image": "cam-battery-pro-black.svg"
         }
       ],
       "imageSize": [
@@ -418,7 +418,7 @@
       "defaultQty": 1,
       "category": "sensors",
       "required": true,
-      "image": "sense-hub.png",
+      "image": "sense-hub.svg",
       "imageSize": [
         275,
         275
@@ -525,7 +525,7 @@
     },
     "badge": {
       "label": "100% satisfaction guarantee",
-      "image": "badge-100-percent-guarantee.png",
+      "image": "badge-100-percent-guarantee.svg",
       "imageSize": [
         261,
         261
