@@ -81,7 +81,7 @@ export function ProductCard({ product }: ProductCardProps) {
       )}
     >
       {/* Image + optional discount badge */}
-      <div className="relative shrink-0 w-[101px] h-[137px] md:w-full md:h-[140px] xl:w-[101px] xl:h-[137px] flex items-center justify-center">
+      <div className="relative shrink-0 w-[80px] sm:w-[101px] h-[120px] sm:h-[137px] md:w-full md:h-[140px] xl:w-[101px] xl:h-[137px] flex items-center justify-center">
         {product.discountLabel && <DiscountBadge label={product.discountLabel} />}
         {imageUrl ? (
           <img
