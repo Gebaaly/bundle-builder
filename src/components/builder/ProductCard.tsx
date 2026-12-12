@@ -4,6 +4,7 @@ import type { Product } from '../../types'
 import { getProductTotalQty, makeLineKey } from '../../utils/calculations'
 import { formatPrice, resolveImageUrl } from '../../utils/formatPrice'
 import { QuantityStepper } from '../common/QuantityStepper'
+import { VariantSelector } from './VariantSelector'
 
 export interface ProductCardProps {
   product: Product
@@ -114,6 +115,19 @@ export function ProductCard({ product }: ProductCardProps) {
               </a>
             </p>
           )}
+          <VariantSelector
+            productName={product.name}
+            category={product.category}
+            variants={product.variants}
+            activeVariantId={activeVariantId}
+            onSelect={(variantId) =>
+              dispatch({
+                type: 'SELECT_VARIANT',
+                productId: product.id,
+                variantId,
+              })
+            }
+          />
         </div>
 
         <div className="flex items-end justify-between gap-2 pt-1 mt-auto">
