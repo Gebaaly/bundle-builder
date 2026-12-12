@@ -16,9 +16,9 @@ npm run build      # Production build (dist/)
 ## Folder Overview
 
 ```text
-public/images/              # Self-contained product PNGs and SVG placeholders
 scripts/download-images.mjs # Fetches CDN images listed in src/data/data.json
 src/
+  assets/images/            # Bundled product, variant, and badge PNGs
   components/
     builder/                # Accordion, Builder, StepHeader, StepContent, ProductCard, VariantSelector
     common/                 # Button, Icon (inline SVGs), QuantityStepper

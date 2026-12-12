@@ -12,158 +12,80 @@
     ],
     "imageSources": {
       "badge-100-percent-guarantee.png": {
-        "size": [
-          261,
-          261
-        ],
-        "alpha": [
-          0,
-          255
-        ],
+        "size": [261, 261],
+        "alpha": [0, 255],
         "bytes": 34415,
         "source": "(from the Figma file image fill)"
       },
       "cam-battery-pro.png": {
-        "size": [
-          2000,
-          2000
-        ],
-        "alpha": [
-          0,
-          255
-        ],
+        "size": [2000, 2000],
+        "alpha": [0, 255],
         "bytes": 939891,
         "source": "https://cdn.shopify.com/s/files/1/0580/0450/4738/files/wyze-battery-cam-pro-wyze-labs-inc-1939761.png"
       },
       "cam-duo-doorbell-black.png": {
-        "size": [
-          1000,
-          1000
-        ],
-        "alpha": [
-          0,
-          255
-        ],
+        "size": [1000, 1000],
+        "alpha": [0, 255],
         "bytes": 304974,
         "source": "https://cdn.shopify.com/s/files/1/0580/0450/4738/files/wyze-duo-cam-battery-doorbell-wyze-labs-inc-148701.png"
       },
       "cam-duo-doorbell.png": {
-        "size": [
-          1000,
-          1000
-        ],
-        "alpha": [
-          0,
-          255
-        ],
+        "size": [1000, 1000],
+        "alpha": [0, 255],
         "bytes": 456076,
         "source": "https://cdn.shopify.com/s/files/1/0580/0450/4738/files/wyze-duo-cam-battery-doorbell-wyze-labs-inc-250890.png"
       },
       "cam-floodlight-v2-black.png": {
-        "size": [
-          1000,
-          1000
-        ],
-        "alpha": [
-          0,
-          255
-        ],
+        "size": [1000, 1000],
+        "alpha": [0, 255],
         "bytes": 202928,
         "source": "https://cdn.shopify.com/s/files/1/0580/0450/4738/files/wyze-cam-floodlight-v2-wyze-labs-inc-863303.png"
       },
       "cam-floodlight-v2.png": {
-        "size": [
-          1000,
-          1000
-        ],
-        "alpha": [
-          0,
-          255
-        ],
+        "size": [1000, 1000],
+        "alpha": [0, 255],
         "bytes": 260438,
         "source": "https://cdn.shopify.com/s/files/1/0580/0450/4738/files/wyze-cam-floodlight-v2-wyze-labs-inc-339891.png"
       },
       "cam-pan-v3.png": {
-        "size": [
-          1868,
-          1868
-        ],
-        "alpha": [
-          0,
-          255
-        ],
+        "size": [1868, 1868],
+        "alpha": [0, 255],
         "bytes": 453103,
         "source": "https://cdn.shopify.com/s/files/1/0580/0450/4738/files/wyze-cam-pan-v3-wyze-labs-inc-4415418.webp"
       },
       "cam-unlimited.png": {
-        "size": [
-          1557,
-          1501
-        ],
-        "alpha": [
-          255,
-          255
-        ],
+        "size": [1557, 1501],
+        "alpha": [255, 255],
         "bytes": 836235,
         "source": "https://cdn.shopify.com/s/files/1/0580/0450/4738/files/wyze-cam-unlimited-wyze-labs-inc-3683206.png"
       },
       "cam-v4-grey.png": {
-        "size": [
-          2000,
-          2000
-        ],
-        "alpha": [
-          0,
-          255
-        ],
+        "size": [2000, 2000],
+        "alpha": [0, 255],
         "bytes": 1049240,
         "source": "https://cdn.shopify.com/s/files/1/0580/0450/4738/files/wyze-cam-v4-wyze-labs-inc-7932440.png"
       },
       "cam-v4.png": {
-        "size": [
-          2000,
-          2000
-        ],
-        "alpha": [
-          0,
-          255
-        ],
+        "size": [2000, 2000],
+        "alpha": [0, 255],
         "bytes": 1046894,
         "source": "https://cdn.shopify.com/s/files/1/0580/0450/4738/files/wyze-cam-v4-wyze-labs-inc-5186547.png"
       },
       "microsd-256gb.png": {
-        "size": [
-          650,
-          651
-        ],
-        "alpha": [
-          0,
-          255
-        ],
+        "size": [650, 651],
+        "alpha": [0, 255],
         "bytes": 55546,
         "source": "https://cdn.shopify.com/s/files/1/0580/0450/4738/products/wyze-microsd-card-wyze-labs-inc-814588.png"
       },
       "sense-hub.png": {
-        "size": [
-          275,
-          275
-        ],
-        "alpha": [
-          0,
-          255
-        ],
+        "size": [275, 275],
+        "alpha": [0, 255],
         "bytes": 52116,
         "source": "(from the Figma file image fill)"
       },
       "sense-motion-sensor.png": {
-        "size": [
-          2048,
-          2048
-        ],
-        "alpha": [
-          0,
-          255
-        ],
+        "size": [2048, 2048],
+        "alpha": [0, 255],
         "bytes": 2476977,
         "source": "https://cdn.shopify.com/s/files/1/0580/0450/4738/products/wyze-sense-motion-sensor-wyze-labs-inc-814192.png"
       }
@@ -233,13 +155,10 @@
           "id": "cam-v4-black",
           "label": "Black",
           "swatch": "#1C1C1C",
-          "image": "cam-v4-black.svg"
+          "image": "cam-v4-black.png"
         }
       ],
-      "imageSize": [
-        2000,
-        2000
-      ]
+      "imageSize": [2000, 2000]
     },
     {
       "id": "cam-pan-v3",
@@ -270,13 +189,10 @@
           "id": "cam-pan-v3-black",
           "label": "Black",
           "swatch": "#1C1C1C",
-          "image": "cam-pan-v3-black.svg"
+          "image": "cam-pan-v3-black.png"
         }
       ],
-      "imageSize": [
-        1868,
-        1868
-      ]
+      "imageSize": [1868, 1868]
     },
     {
       "id": "cam-floodlight-v2",
@@ -293,10 +209,7 @@
       "category": "cameras",
       "required": false,
       "image": "cam-floodlight-v2.png",
-      "imageSize": [
-        1000,
-        1000
-      ],
+      "imageSize": [1000, 1000],
       "variants": [
         {
           "id": "cam-floodlight-v2-white",
@@ -327,22 +240,19 @@
       "category": "cameras",
       "required": false,
       "image": "cam-duo-doorbell.png",
-      "imageSize": [
-        1000,
-        1000
-      ],
+      "imageSize": [1000, 1000],
       "variants": [
         {
           "id": "cam-duo-doorbell-white",
           "label": "White",
           "swatch": "#FFFFFF",
-          "image": "cam-duo-doorbell-silver.svg"
+          "image": "cam-duo-doorbell-silver.png"
         },
         {
           "id": "cam-duo-doorbell-black",
           "label": "Black",
           "swatch": "#1C1C1C",
-          "image": "cam-duo-doorbell.png"
+          "image": "cam-duo-doorbell-black.png"
         }
       ],
       "note": "Wyze sells this doorbell in Silver and Black; the design shows a black unit with a \"White\" chip, so the White variant points at the silver render."
@@ -374,13 +284,10 @@
           "id": "cam-battery-pro-black",
           "label": "Black",
           "swatch": "#1C1C1C",
-          "image": "cam-battery-pro-black.svg"
+          "image": "cam-battery-pro-black.png"
         }
       ],
-      "imageSize": [
-        2000,
-        2000
-      ]
+      "imageSize": [2000, 2000]
     },
     {
       "id": "sense-motion-sensor",
@@ -397,10 +304,7 @@
       "category": "sensors",
       "required": false,
       "image": "sense-motion-sensor.png",
-      "imageSize": [
-        2048,
-        2048
-      ],
+      "imageSize": [2048, 2048],
       "note": "Only appears in the review panel, as qty 2 for $59.98 (29.99 per unit). Identify the image before shipping: the fill is a plain white box and I could not confirm it is the motion sensor.",
       "variants": []
     },
@@ -418,11 +322,8 @@
       "defaultQty": 1,
       "category": "sensors",
       "required": true,
-      "image": "sense-hub.svg",
-      "imageSize": [
-        275,
-        275
-      ],
+      "image": "sense-hub.png",
+      "imageSize": [275, 275],
       "note": "Wyze no longer lists the Sense Hub on wyze.com, so this is the file's own image fill (275x275). Ask the user for a bigger one if it matters.",
       "variants": []
     },
@@ -441,10 +342,7 @@
       "category": "accessories",
       "required": false,
       "image": "microsd-256gb.png",
-      "imageSize": [
-        650,
-        651
-      ],
+      "imageSize": [650, 651],
       "note": "Review panel shows qty 2 for $41.96 (20.98 per unit).",
       "variants": []
     },
@@ -466,10 +364,7 @@
       "image": "cam-unlimited.png",
       "note": "Wyze publishes this as a marketing graphic (dark background, includes a phone mock-up), not a standalone logo mark. A cropped logo can be produced if needed.",
       "variants": [],
-      "imageSize": [
-        1557,
-        1501
-      ]
+      "imageSize": [1557, 1501]
     },
     {
       "id": "fast-shipping",
@@ -490,12 +385,7 @@
     }
   ],
   "reviewDefaults": {
-    "groupOrder": [
-      "cameras",
-      "sensors",
-      "accessories",
-      "plan"
-    ],
+    "groupOrder": ["cameras", "sensors", "accessories", "plan"],
     "groupLabels": {
       "cameras": "CAMERAS",
       "sensors": "SENSORS",
@@ -525,11 +415,8 @@
     },
     "badge": {
       "label": "100% satisfaction guarantee",
-      "image": "badge-100-percent-guarantee.svg",
-      "imageSize": [
-        261,
-        261
-      ]
+      "image": "badge-100-percent-guarantee.png",
+      "imageSize": [261, 261]
     }
   },
   "seedTotals": {
