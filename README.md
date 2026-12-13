@@ -20,8 +20,9 @@ npm run test:ci    # Run Vitest once
 ## Folder Overview
 
 ```text
+scripts/download-images.mjs # Fetches CDN images listed in src/data/data.json
 src/
-  assets/images/            # Product, variant and badge PNGs, bundled by Vite
+  assets/images/            # Bundled product, variant, and badge PNGs
   components/
     builder/                # Accordion, Builder, StepHeader, StepContent, ProductCard, VariantSelector
     common/                 # Button, Icon (inline SVGs), QuantityStepper

@@ -1,10 +1,17 @@
 import type { CategoryId } from '../types'
 
-const CATEGORY_IMAGE_DIR: Partial<Record<CategoryId, string>> = {
-  cameras: 'cameras',
-  sensors: 'sensors',
-  accessories: 'accessories',
-  plan: 'plans',
+const assetModules = import.meta.glob('../assets/images/*', {
+  eager: true,
+  query: '?url',
+  import: 'default',
+}) as Record<string, string>
+
+const IMAGE_URL_BY_FILENAME: Record<string, string> = {}
+for (const [assetPath, assetUrl] of Object.entries(assetModules)) {
+  const basename = assetPath.split('/').pop()
+  if (basename) {
+    IMAGE_URL_BY_FILENAME[basename] = assetUrl
+  }
 }
 
 export interface FormatPriceOptions {
@@ -31,15 +38,27 @@ export function formatPrice(amount: number, options?: FormatPriceOptions): strin
 }
 
 /**
- * Resolves a product or badge filename from `data.json` to its public `/images/...` path.
+ * Resolves a product, variant, or badge filename from `data.json` to its bundled
+ * `src/assets/images/*` URL, or `null` when missing or unknown.
  */
 export function resolveImageUrl(
   filename: string | null | undefined,
-  category?: CategoryId,
+  _category?: CategoryId,
 ): string | null {
   if (!filename) {
     return null
   }
-  const dir = category ? CATEGORY_IMAGE_DIR[category] : undefined
-  return dir ? `/images/${dir}/${filename}` : `/images/${filename}`
+
+  if (IMAGE_URL_BY_FILENAME[filename]) {
+    return IMAGE_URL_BY_FILENAME[filename]
+  }
+
+  if (filename.endsWith('.svg')) {
+    const pngFallback = filename.replace(/\.svg$/i, '.png')
+    if (IMAGE_URL_BY_FILENAME[pngFallback]) {
+      return IMAGE_URL_BY_FILENAME[pngFallback]
+    }
+  }
+
+  return null
 }

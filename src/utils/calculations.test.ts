@@ -26,17 +26,24 @@ describe('formatPrice', () => {
 })
 
 describe('resolveImageUrl', () => {
-  it('resolves category subdirectories and root badge', () => {
-    expect(resolveImageUrl('cam-v4.png', 'cameras')).toBe('/images/cameras/cam-v4.png')
-    expect(resolveImageUrl('sense-hub.svg', 'sensors')).toBe('/images/sensors/sense-hub.svg')
-    expect(resolveImageUrl('microsd-256gb.png', 'accessories')).toBe(
-      '/images/accessories/microsd-256gb.png',
-    )
-    expect(resolveImageUrl('cam-unlimited.png', 'plan')).toBe('/images/plans/cam-unlimited.png')
-    expect(resolveImageUrl('badge-100-percent-guarantee.svg')).toBe(
-      '/images/badge-100-percent-guarantee.svg',
-    )
+  it('resolves bundled asset filenames to non-empty URLs and returns null for missing/unknown', () => {
+    const knownFiles = [
+      bundleData.reviewDefaults.badge.image,
+      ...bundleData.products.flatMap((product) => [
+        ...(product.image ? [product.image] : []),
+        ...product.variants.map((variant) => variant.image),
+      ]),
+    ]
+
+    for (const filename of knownFiles) {
+      const resolved = resolveImageUrl(filename)
+      expect(resolved, `Expected ${filename} to resolve`).toBeTruthy()
+      expect(typeof resolved).toBe('string')
+    }
+
+    expect(resolveImageUrl('unknown-asset.png', 'cameras')).toBeNull()
     expect(resolveImageUrl(null, 'cameras')).toBeNull()
+    expect(resolveImageUrl(undefined)).toBeNull()
   })
 })
 
